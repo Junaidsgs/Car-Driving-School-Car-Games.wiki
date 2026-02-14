@@ -6,7 +6,7 @@
 * **Genre:** Simulation, Racing, Educational
 * **Platform:** Android, PC (via Google Play Games)
 * **Current Version:** (Varies with device, typically 2.x+)
-* **Engine:** Unity (Presumed based on file structure)
+* **Engine:** Unity 
 * **Downloads:** 100 Million+
 
 ---
