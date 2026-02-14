@@ -45,6 +45,5 @@ The game has received positive attention for its educational approach to driving
 Due to the success of the original, Spark Game Studios released a sequel titled **Car Driving School Car Games 2**, which features updated graphics and new vehicle rosters.
 
 
-* **Official Developer Website:** [[Spark Game Studios](https://sparkgamestudios.com/)](https://sparkgamestudios.com/)
-* **Google Play Store Listing:** [[Car Driving School : Car Games](https://play.google.com/store/apps/details?id=com.SGS.DrivingSchoolGames.RealCarParkingSimulator)](https://play.google.com/store/apps/details?id=com.SGS.DrivingSchoolGames.RealCarParkingSimulator)
-* **Privacy Policy:** [[Spark Game Studios Privacy](http://www.sparkgamestudios.com/privacy)](http://www.sparkgamestudios.com/privacy)
+* **Official Developer Website:** [[Spark Game Studios](https://sparkgamestudios.com/)
+* **Google Play Store Listing:** [[Car Driving School : Car Games](https://play.google.com/store/apps/details?id=com.SGS.DrivingSchoolGames.RealCarParkingSimulator)]
